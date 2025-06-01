@@ -1,5 +1,3 @@
 Welcome to the NRE7203 wiki! Documentation for NRE7203 homework and projects can be found at the link below.
-`NRE7203 Documentation`_
-.. _NRE7203 Documentation: https://blankenshipj15.github.io/NRE7203/
 
 https://blankenshipj15.github.io/NRE7203/
